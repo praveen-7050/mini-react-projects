@@ -1,0 +1,141 @@
+body {
+  background: #121212;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.registration-form {
+  background: #1e1e1e;
+  border-radius: 15px;
+  padding: 40px 50px; 
+  width: 100%;           
+  max-width: 700px;    
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffcc00;
+  letter-spacing: 1px;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #ffcc00, 0 0 10px #ffcc00; }
+  to { text-shadow: 0 0 20px #ffcc00, 0 0 30px #ffcc00; }
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.form-control, .form-select, .input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #2b2b2b;
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus, .input-group input:focus {
+  outline: none;
+  box-shadow: 0 0 10px #ffcc00;
+  background: #3a3a3a;
+}
+
+.is-invalid {
+  border: 2px solid #ff4d6d !important;
+}
+
+.invalid-feedback, .text-danger {
+  color: #ff4d6d;
+  font-size: 0.875rem;
+  margin-top: 4px;
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.input-group {
+  display: flex;
+}
+
+.input-group button {
+  background: #ffcc00;
+  border: none;
+  padding: 0 15px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-weight: bold;
+  color: #121212;
+  transition: all 0.3s ease;
+}
+
+.input-group button:hover {
+  background: #ffc107cc;
+}
+
+.form-check-input {
+  background: #2b2b2b;
+  border: 1px solid #444;
+  transition: all 0.3s ease;
+}
+
+.form-check-input:checked {
+  background: #ffcc00;
+  border-color: #ffcc00;
+}
+
+.form-check-label {
+  color: #ccc;
+  margin-left: 5px;
+}
+
+.btn-primary {
+  background: #ffcc00;
+  color: #121212;
+  border: none;
+  font-size: 1.1rem;
+  padding: 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #ffc107cc;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255,204,0,0.4);
+}
+
+.d-flex.gap-3 {
+  flex-wrap: wrap;
+}
